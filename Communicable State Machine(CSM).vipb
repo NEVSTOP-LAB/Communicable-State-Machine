@@ -1,4 +1,4 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2023-07-01 11:20:47" Modified_Date="2026-12-09 16:32:56" Creator="liyao" Comments="" ID="e622188f87376294ffa91faa0cf292cf">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2023-07-01 11:20:47" Modified_Date="2026-12-09 16:34:18" Creator="liyao" Comments="" ID="afb2512e7f187538f058c1a0645dc499">
   <Library_General_Settings>
     <Package_File_Name>NEVSTOP_lib_Communicable_State_Machine</Package_File_Name>
     <Library_Version>2026.10.0.1</Library_Version>
@@ -68,7 +68,8 @@ For information on NEVSTOP-LAB, visit: &lt;color=blue&gt;&lt;u&gt;&lt;i&gt;https
       <Copyright/>
       <Packager>NEVSTOP</Packager>
       <URL>https://github.com/NEVSTOP-LAB</URL>
-      <Release_Notes/>
+      <Release_Notes>## Debug Tools
+[add] #642 now support running history command in debug-console</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
