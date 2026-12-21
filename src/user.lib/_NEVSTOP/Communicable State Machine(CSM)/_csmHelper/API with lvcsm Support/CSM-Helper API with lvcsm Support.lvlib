@@ -30,6 +30,7 @@
 		<Item Name="Read CSMs.vi" Type="VI" URL="../Read CSMs.vi"/>
 		<Item Name="Add CSM Module.vi" Type="VI" URL="../Add CSM Module.vi"/>
 		<Item Name="Delete CSM Module.vi" Type="VI" URL="../Delete CSM Module.vi"/>
+		<Item Name="Delete CSM-VI.vi" Type="VI" URL="../Delete CSM-VI.vi"/>
 		<Item Name="Add CSM-VI.vi" Type="VI" URL="../Add CSM-VI.vi"/>
 		<Item Name="Jump to CSM State.vi" Type="VI" URL="../Jump to CSM State.vi"/>
 		<Item Name="Read CSM API with lvcsm Support.vi" Type="VI" URL="../Read CSM API with lvcsm Support.vi"/>
@@ -37,7 +38,6 @@
 		<Item Name="Read CSM User-States with lvcsm Support.vi" Type="VI" URL="../Read CSM User-States with lvcsm Support.vi"/>
 		<Item Name="Read CSM Status with lvcsm Support.vi" Type="VI" URL="../Read CSM Status with lvcsm Support.vi"/>
 		<Item Name="Update Case Frame to Image.vi" Type="VI" URL="../Update Case Frame to Image.vi"/>
-		<Item Name="Delete CSM-VI.vi" Type="VI" URL="../Delete CSM-VI.vi"/>
 		<Item Name="Refresh Online CSMs in lvcsm.vi" Type="VI" URL="../Refresh Online CSMs in lvcsm.vi"/>
 		<Item Name="Delete CSM State.vi" Type="VI" URL="../Delete CSM State.vi"/>
 	</Item>
