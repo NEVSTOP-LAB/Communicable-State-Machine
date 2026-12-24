@@ -51,7 +51,7 @@ jobs:
       - uses: FranzDiebold/github-env-vars-action@v2
 
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v4.2.2
+      - uses: NEVSTOP-LAB/checkout@v1
 
       # --- Step 1: Check for broken VIs ---
       - id: Check_Broken_VIs
